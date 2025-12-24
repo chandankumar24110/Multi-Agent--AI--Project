@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+pydantic
+requests
+python-dotenv
+httpx
+langchain-openai
+pytest
+pip install -r requirements.txt
